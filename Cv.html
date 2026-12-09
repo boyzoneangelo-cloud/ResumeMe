@@ -11,6 +11,12 @@
     
         <main>
                 <aside>
+                    
+                    <form action="">
+                        <h5 class="loha">Objectif</h5>
+                        <textarea name="Obj" id="MyObj" class="miditra"></textarea>
+                    </form>
+                    
                     <form action="">
                         <h5 class="loha">Nom &and; Prenom</h5>
                         <input type="text" placeholder="Nom" id="name" class="miditra">
@@ -57,11 +63,6 @@
                         <input type="text" placeholder="Loisir" id="Inloisir1" class="miditra">
                         <input type="text" placeholder="Loisir" id="Inloisir2" class="miditra">
                         <input type="text" placeholder="Loisir" id="Inloisir3" class="miditra">
-                    </form>
-
-                    <form action="">
-                        <h5 class="loha">Objectif</h5>
-                        <textarea name="Obj" id="MyObj" class="miditra"></textarea>
                     </form>
                 </aside>
             <section class="aImprimer">
@@ -127,28 +128,26 @@
                 </article>
             </section>
             <section class="no-print">
-                <header>Navigation</header>
-                <nav  class="sisiny">
-                    <h3>Navigation tools</h3>
+                <header>Edit tools</header>
+                <div  class="sisiny">
+                    <h3>navigation</h3>
                     <a href="#" id="trano">Home</a>
                     <a href="./logo et guide/Guide.pdf" target="_blank">Guide</a>
                     <a href="mailto:boyzoneangelo@gmail.com" target="_blank" rel="noopener noreferrer">Comment</a>
-                </nav>
-                <p class="head">Edition</p>
+                </div>
+
                 <div class="sisiny">
-                    <h3>image &and; Style</h3>
+                    <h3> uploading image</h3>
                     <input type="file" id="chooseimage" name="image">
                 </div>
 
                 <div class="sisiny">
-                    <button type="button" id="imageTheme">Style1</button>
-                    <button type="button" id="imageTheme2">Style2</button>
-                </div>
-                <div  class="sisiny">
-                    <h3>Function tools</h3>
-                    <button type="button" id="toprint">Print</button>
-                    <button type="button" id="toexport">Export</button>
-                    <button type="button" id="clearInput">Clear</button>
+                    <h3>Style</h3>
+                    <button type="button" id="ThemeDefault">Default</button>
+                    <button type="button" id="Theme">Style1</button>
+                    <button type="button" id="Theme2">Style2</button>
+                    <button type="button" id="Theme3">Style3</button>
+                    <button type="button" id="Theme4">Style4</button>
                 </div>
                 <div  class="sisiny">
                     <h3>Themes tools</h3>
@@ -158,6 +157,12 @@
                     <button type="button" id="Create">Design</button>
                     <button type="button" id="Native">Medical</button>
                     <button type="button" id="Defaut">Default</button>
+                </div>
+                <div  class="sisiny">
+                    <h3>Function tools</h3>
+                    <button type="button" id="toprint">Print</button>
+                    <button type="button" id="toexport">Export</button>
+                    <button type="button" id="clearInput">Clear</button>
                 </div>
             </section>
         </main>

@@ -264,39 +264,9 @@ PrintOut.addEventListener('click',(event)=>{
         alert('misy tsy mety eo')
     }
     else{
-        window.print();  
+        window.print();
     }
 })
-
-
-//#############################
-//exportationtomsword
-/*#############################
-const exportation=document.getElementById('toexport');
-
-exportation.addEventListener('click',()=>{
-    //Alaina aloha ilay innerhtml 
-    let ranomaso=document.querySelector('.aimprimer');
-
-    let enteteWord=`<html xmlns:o='urn:schemas-microsoft-com:office:office'
-              xmlns:w='urn:schemas-microsoft-com:office:word'
-              xmlns='http://www.w3.org/TR/REC-html40'>
-        <head><meta charset='utf-8'><title>CV</title></head>
-        <body>
-    `;
-    const piedWord = '</body></html>';
-    const sourceHTML = enteteWord + ranomaso+ piedWord;
-
-    const blob = new Blob(['\ufeff', sourceHTML], {
-        type: 'application/msword'
-    });
-
-    const lien = document.createElement('a');
-    lien.href = URL.createObjectURL(blob);
-    lien.download = `CV_${Name.value || 'ResumeMe'}.doc`;
-    lien.click();
-
-})*/
 
 //#############################
 // Export Word (.doc) mila analyse
@@ -307,7 +277,7 @@ if (btnExport) {
     btnExport.addEventListener('click', (event) => {
         event.preventDefault();
 
-        const anarana = (Name && Name.value.trim()) ? Name.value.trim() : (nom && nom.textContent.trim()) || 'Nom';
+        const anarana = (Name.value.trim()) ? Name.value.trim() : (nom.textContent.trim()) || 'Nom';
         const fanampiny = (FirstName && FirstName.value.trim()) ? FirstName.value.trim() : (prenom && prenom.textContent.trim()) || 'Prenom';
         const asa = (Metier && Metier.value.trim()) ? Metier.value.trim() : (job && job.textContent.trim()) || 'Metier';
 
@@ -338,9 +308,7 @@ if (btnExport) {
         const loisirC = (inloisirTrois && inloisirTrois.value.trim()) || (LoisirTrois && LoisirTrois.textContent.trim()) || '';
 
         const htmlWord = `
-            <html xmlns:o="urn:schemas-microsoft-com:office:office"
-                  xmlns:w="urn:schemas-microsoft-com:office:word"
-                  xmlns="http://www.w3.org/TR/REC-html40">
+            <html>
             <head>
                 <meta charset="utf-8">
                 <title>CV - ${fanampiny} ${anarana}</title>
@@ -354,11 +322,25 @@ if (btnExport) {
                     h2 { margin: 0 0 6px 0; font-size: 13pt; color: navy; text-transform: uppercase; border-bottom: 1px solid navy; }
                     ul { margin: 4px 0 12px 18px; padding: 0; }
                     li { margin-bottom: 4px; }
+                    .sarykely{border:solid 5rem; width: 90%; height:2rem;}
                 </style>
             </head>
             <body>
                 <table>
                     <tr>
+                        <td class="col-gauche">
+                          photo 4x4                       
+                        </td> 
+                        <td class="col-droite"> 
+                            <h1>${fanampiny} ${anarana}</h1>
+                            <p><strong>${asa}</strong></p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <div class="sarykely">
+                            photo 4x4
+                        </div>
+                            
                         <td class="col-gauche">
                             <h2>Profil</h2>
                             <ul>
@@ -382,8 +364,6 @@ if (btnExport) {
                             </ul>
                         </td>
                         <td class="col-droite">
-                            <h1>${fanampiny} ${anarana}</h1>
-                            <p><strong>${asa}</strong></p>
 
                             <h2>Objectif</h2>
                             <p>${tanjonaTexte}</p>
@@ -420,7 +400,7 @@ if (btnExport) {
         });
 
         const url = URL.createObjectURL(blob);
-        const lien = document.createElement('a');
+       const lien = document.createElement('a');
         lien.href = url;
         lien.download = `CV_${fanampiny}_${anarana}.doc`;
         document.body.appendChild(lien);
@@ -512,7 +492,7 @@ btnClassique.addEventListener('click',()=>{
 });
 
 btnModerne.addEventListener('click',()=>{
-    sisiny.style.backgroundColor='#a0f8e4';
+    sisiny.style.backgroundColor='#0517433a';
     fanampy.style.color='#0F766E';
     anara.style.color='#0F766E';
     asa.style.color='#111827';
@@ -579,4 +559,69 @@ btnDefaut.addEventListener('click',()=>{
 let accueil=document.getElementById('trano');
 accueil.addEventListener('click', ()=>{
     window.location.href='index.html';
+})
+
+//########################################
+//styLing
+//########################################
+let styleDefault=document.getElementById('ThemeDefault');
+let styleOne=document.getElementById('Theme');
+let styleTwo=document.getElementById('Theme2');
+let styleThree=document.getElementById('Theme3');
+let styleFour=document.getElementById('Theme4');
+
+styleDefault.addEventListener('click',()=>{
+    sisiny.style.backgroundColor='var(--btnhover)';
+    sisiny.style.border='';
+    sisiny.style.borderTopLeftRadius='0.5rem';
+    sisiny.style.borderTopRightRadius='0.5rem';
+    display.style.borderTopLeftRadius='0.5rem';
+    display.style.borderTopRightRadius='0.5rem';
+    display.style.borderBottomLeftRadius='0.5rem';
+    display.style.borderBottomRightRadius='0.5rem';
+})
+
+ styleOne.addEventListener('click',(e)=>{
+    e.preventDefault();
+    sisiny.style.borderTopLeftRadius='4rem';
+    sisiny.style.borderTopRightRadius='4rem';
+    sisiny.style.border='double 0.3rem';
+    display.style.borderTopLeftRadius='5rem';
+    display.style.borderTopRightRadius='5rem';
+    display.style.borderBottomLeftRadius='0.5rem';
+    display.style.borderBottomRightRadius='0.5rem';
+
+ })
+
+ styleTwo.addEventListener('click',(eva)=>{
+    eva.preventDefault();
+    sisiny.style.borderTopLeftRadius='7rem';
+    sisiny.style.borderTopRightRadius='7rem';
+    sisiny.style.border='dashed 0.1rem';
+    display.style.borderTopLeftRadius='6.5rem';
+    display.style.borderBottomLeftRadius='6.5rem';
+    display.style.borderTopRightRadius='6.5rem';
+    display.style.borderBottomRightRadius='6.5rem';
+ })
+
+styleThree.addEventListener('click',()=>{
+    sisiny.style.borderTopLeftRadius='0.5rem';
+    sisiny.style.borderTopRightRadius='5rem';
+    sisiny.style.border='solid 0.3rem';
+    display.style.borderTopLeftRadius='1rem';
+    display.style.borderTopRightRadius='4.5rem';
+    display.style.borderBottomLeftRadius='0.5rem';
+    display.style.borderBottomRightRadius='0.5rem';
+})
+
+styleFour.addEventListener('click',()=>{
+    sisiny.style.borderTopLeftRadius='0.5rem';
+    sisiny.style.borderTopRightRadius='5rem';
+    sisiny.style.borderBottomLeftRadius='5rem';
+    sisiny.style.borderBottomRightRadius='0.5rem';
+    sisiny.style.border='solid 0.3rem';
+    display.style.borderTopLeftRadius='0.5rem';
+    display.style.borderTopRightRadius='4.5rem';
+    display.style.borderBottomLeftRadius='4.5rem';
+    display.style.borderBottomRightRadius='0.5rem';
 })

@@ -50,15 +50,18 @@ let android=document.getElementById('Telephone');
 position.addEventListener('input', function(event){
     event.preventDefault();
     localisation.textContent=position.value;
+    localisation.style.listStyle='square'
     
 })
 mail.addEventListener('input', function(event){
     event.preventDefault();
     valopy.textContent=mail.value;
+    valopy.style.listStyle='square'
 })
 phone.addEventListener('input',function(io){
     io.preventDefault();
     android.textContent=phone.value;
+    android.style.listStyle='square'
 })
 
 //#############################
@@ -81,16 +84,19 @@ let combat3=document.getElementById('c3');
 tech1.addEventListener('input', function(ao){
     ao.preventDefault();
     combat.textContent=tech1.value;
+    combat.style.listStyle='square'
 })
 
 tech2.addEventListener('input', function(ao){
     ao.preventDefault();
     combat2.textContent=tech2.value;
+    combat2.style.listStyle='square'
 })
 
 tech3.addEventListener('input', function(ao){
     ao.preventDefault();
     combat3.textContent=tech3.value;
+    combat3.style.listStyle='square'
 })
 
 //#################################
@@ -144,6 +150,18 @@ Nytanjoko.addEventListener('input',function(event){
 })
 
 //###############################
+//objautonakà
+//###############################
+const demoObj='Dynamique, sérieux et motivé, je souhaite intégrer votre équipe afin de mettre mes compétences à profit et contribuer efficacement aux objectifs de l\'entreprise.'
+const auto=document.getElementById('ObjAuto');
+auto.addEventListener('click',()=>{
+    Ilaytanjoko.textContent=demoObj;
+    Nytanjoko.value=demoObj;
+})
+
+
+
+//###############################
 //InputExps
 //###############################
 let experience1=document.getElementById('Myexp1');
@@ -163,16 +181,19 @@ let expert3=document.getElementById('exp3');
 experience1.addEventListener('input',function(t){
     t.preventDefault();
     expert1.textContent=experience1.value;
+    expert1.style.listStyle='square'
 })
 
 experience2.addEventListener('input',function(t){
     t.preventDefault();
     expert2.textContent=experience2.value;
+    expert2.style.listStyle='square'
 })
 
 experience3.addEventListener('input',function(t){
     t.preventDefault();
     expert3.textContent=experience3.value;
+    expert3.style.listStyle='square'
 })
 
 //###############################
@@ -196,17 +217,131 @@ let Lebacc=document.getElementById('Tle');
 CP.addEventListener('input',function(adama){
     adama.preventDefault();
     LeCP.textContent=CP.value;
+    LeCP.style.listStyle='square'
 })
 
 BPC.addEventListener('input',function(adama){
     adama.preventDefault();
     Lebepc.textContent=BPC.value;
+    Lebepc.style.listStyle='square'
 })
 
 PRO.addEventListener('input',function(adama){
     adama.preventDefault();
     Lebacc.textContent=PRO.value;
+    Lebacc.style.listStyle='square'
 })
+
+//##############################
+//Manipulation school input && date
+//##############################
+let MyDaty1=document.querySelector('.Date1');
+let MyDaty2=document.querySelector('.Date2');
+let MyDaty3=document.querySelector('.Date3');
+
+//##############################
+//Manipulation date input
+//##############################
+let Daty1=document.querySelector('.datyBoss1');
+let Daty2=document.querySelector('.datyBoss2');
+let Daty3=document.querySelector('.datyBoss3');
+
+//###############################
+//toolToShowIt
+//###############################
+MyDaty1.addEventListener('input',()=>{
+    Daty1.textContent=MyDaty1.value + ' | ';
+})
+
+MyDaty2.addEventListener('input',()=>{
+    Daty2.textContent=MyDaty2.value + ' | ';
+})
+
+MyDaty3.addEventListener('input',()=>{
+    Daty3.textContent=MyDaty3.value + ' | ';
+})
+
+
+//###############################
+//Manip ireo Ecole input
+//###############################
+let Myschool1=document.querySelector('.Ecole1')
+let Myschool2=document.querySelector('.Ecole2')
+let Myschool3=document.querySelector('.Ecole3')
+
+//let'sShowIt
+let MeuSchool1=document.querySelector('.Ecol1')
+let MeuSchool2=document.querySelector('.Ecol2')
+let MeuSchool3=document.querySelector('.Ecol3')
+
+//makeItAlive
+Myschool1.addEventListener('input',()=>{
+    MeuSchool1.textContent=Myschool1.value;
+    MeuSchool1.style.listStyle='square'
+})
+
+Myschool2.addEventListener('input',()=>{
+    MeuSchool2.textContent=Myschool2.value;
+    MeuSchool2.style.listStyle='square'
+})
+
+Myschool3.addEventListener('input',()=>{
+    MeuSchool3.textContent=Myschool3.value;
+    MeuSchool3.style.listStyle='square'
+})
+
+//###############################
+//dateexperiencesInputs
+//###############################
+let ExpDate1=document.querySelector('.Date4')
+let ExpDate2=document.querySelector('.Date5')
+let ExpDate3=document.querySelector('.Date6')
+
+//IreoHandray ireo inputs avy ao ami'ny dateexper
+let IleDaty1=document.querySelector('.datyAsa1')
+let IleDaty2=document.querySelector('.datyAsa2')
+let IleDaty3=document.querySelector('.datyAsa3')
+
+//let'smakeItalive
+ExpDate1.addEventListener('input',()=>{
+    IleDaty1.textContent=ExpDate1.value + ' | ';
+})
+
+ExpDate2.addEventListener('input',()=>{
+    IleDaty2.textContent=ExpDate2.value  + ' | ';
+})
+
+ExpDate3.addEventListener('input',()=>{
+    IleDaty3.textContent=ExpDate3.value  + ' | ';
+})
+
+
+//##############################
+//WillTakeallmYinputsexp
+//##############################
+let ExpEse1=document.querySelector('.Ese1')
+let ExpEse2=document.querySelector('.Ese2')
+let ExpEse3=document.querySelector('.Ese3')
+
+//Let'sShowItonYourResume
+let ExpOu1=document.querySelector('.Entreprise1')
+let ExpOu2=document.querySelector('.Entreprise2')
+let ExpOu3=document.querySelector('.Entreprise3')
+
+//makeItAliveNOw
+ExpEse1.addEventListener('input',()=>{
+    ExpOu1.textContent=ExpEse1.value;
+    ExpOu1.style.listStyle='square'
+})
+ExpEse2.addEventListener('input',()=>{
+    ExpOu2.textContent=ExpEse2.value;
+    ExpOu2.style.listStyle='square'
+})
+ExpEse3.addEventListener('input',()=>{
+    ExpOu3.textContent=ExpEse3.value;
+    ExpOu3.style.listStyle='square'
+})
+
 
 //###############################
 //InputLoisirs
@@ -226,16 +361,19 @@ let LoisirTrois=document.getElementById('L3');
 inloisirUn.addEventListener('input',function(a){
     a.preventDefault();
     LoisirUn.textContent=inloisirUn.value;
+    LoisirUn.style.listStyle='square'
 })
 
 inloisirDeux.addEventListener('input',function(a){
     a.preventDefault();
     LoisirDeux.textContent=inloisirDeux.value;
+    LoisirDeux.style.listStyle='square'
 })
 
 inloisirTrois.addEventListener('input',function(a){
     a.preventDefault();
     LoisirTrois.textContent=inloisirTrois.value;
+    LoisirTrois.style.listStyle='square';
 })
 
 //##############################
@@ -438,26 +576,53 @@ btnClear.addEventListener('click', (m) => {
     prenom.textContent = '';
     job.textContent = '';
     localisation.textContent = '';
+    localisation.style.listStyle = 'none';
     valopy.textContent = '';
+    valopy.style.listStyle = 'none';
     android.textContent = '';
+    android.style.listStyle = 'none';
     combat.textContent = '';
+    combat.style.listStyle = 'none';
     combat2.textContent = '';
+    combat2.style.listStyle = 'none';
     combat3.textContent = '';
+    combat3.style.listStyle = 'none';
     spkFrench.textContent = '';
     spkAnglais.textContent = '';
     spkMalagasy.textContent = '';
     Ilaytanjoko.textContent = '';
     expert1.textContent = '';
+    expert1.style.listStyle = 'none';
     expert2.textContent = '';
+    expert2.style.listStyle = 'none';
     expert3.textContent = '';
+    expert3.style.listStyle = 'none';
     LeCP.textContent = '';
+    LeCP.style.listStyle = 'none';
     Lebepc.textContent = '';
+    Lebepc.style.listStyle = 'none';
     Lebacc.textContent = '';
+    Lebacc.style.listStyle = 'none';
     LoisirUn.textContent = '';
+    LoisirUn.style.listStyle = 'none';
     LoisirDeux.textContent = '';
+    LoisirDeux.style.listStyle = 'none';
     LoisirTrois.textContent = '';
+    LoisirTrois.style.listStyle = 'none';
+    //makeItAliveNOw
+    ExpOu1.textContent='';
+    ExpOu2.textContent='';
+    ExpOu3.textContent='';
+
+    IleDaty1.textContent='';
+    IleDaty2.textContent='';
+    IleDaty3.textContent='';
+    Daty1.textContent='',Daty2.textContent='',Daty3.textContent='';
+    MeuSchool1.textContent='',MeuSchool2.textContent='',MeuSchool3.textContent='';
+    
 
     alert('Voafafa avokoa');
+
 });
 
 //####################################

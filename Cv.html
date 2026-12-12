@@ -3,7 +3,7 @@
 <header>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MyCV</title>
+    <title>ResumeMe</title>
     <link rel="stylesheet" href="Cv.css">
     <script src="ScriptO.js" defer></script>
 </header>
@@ -33,15 +33,43 @@
 
                     <form action="">
                         <h5 class="loha">Formation</h5>
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date1" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Ecole" class="Ecole1" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Formation" id="cepe" class="miditra">
+
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date2" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Ecole" class="Ecole2" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Formation" id="bepc" class="miditra">
+
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date3" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Ecole" class="Ecole3" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Formation" id="bacc" class="miditra">
                     </form>
 
                     <form action="">
                         <h5 class="loha">Experiences</h5>
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date4" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Entreprise" class="Ese1" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Experience" id="Myexp1" class="miditra">
+
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date5" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Entreprise" class="Ese2" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Experience" id="Myexp2" class="miditra">
+
+                        <div class="izyireo" style="display: flex;flex-direction: row;">
+                            <input type="text" placeholder="Date" class="Date6" style="max-width: 5.5rem;">
+                            <input type="text" placeholder="Entreprise" class="Ese3" style="max-width: 5.5rem;">
+                        </div>
                         <input type="text" placeholder="Experience" id="Myexp3" class="miditra">
                     </form>
 
@@ -54,9 +82,9 @@
 
                     <form action="">
                         <h5 class="loha">Langue</h5>
-                        <input type="text" placeholder="Langue" id="LinguaF" class="miditra">
-                        <input type="text" placeholder="Langue" id="LinguaE" class="miditra">
-                        <input type="text" placeholder="Langue" id="LinguaM" class="miditra">
+                        <input type="text" placeholder="Langue 1" id="LinguaF" class="miditra">
+                        <input type="text" placeholder="Langue 2" id="LinguaE" class="miditra">
+                        <input type="text" placeholder="Langue 3" id="LinguaM" class="miditra">
 
                     <form action="">
                         <h5 class="loha">Loisir</h5>
@@ -72,9 +100,9 @@
                         
                         <div id="Profil">
                             <h4>Profil</h4>
-                                <li id="Adresse">Votre Adresse</li>
-                                <li id="Email">Votre Email</li>
-                                <li id="Telephone">Votre Telephone</li>
+                                <img src="./icon/Local.png" alt="" style="filter:grayscale(100%) invert(10%); margin-left: 0.5rem;" class="img">&nbsp;:&nbsp;<span id="Adresse">Votre Adresse</span><br><br>
+                                <img src="./icon/email.png" alt="" style="filter: grayscale(100%) invert(100%);margin-left: 0.5rem;" class="img">&nbsp;:&nbsp;<span id="Email">Votre Email</span><br><br>
+                                <img src="./icon/phone.png" alt="" style="filter: grayscale(100%) invert(100%); margin-left: 0.5rem;" class="img">&nbsp;:&nbsp;<span id="Telephone">Votre Telephone</span>
                         </div>
 
                         <div id="Competence">
@@ -86,9 +114,45 @@
 
                         <div id="Langue">
                             <h4>Langues</h4>
-                                <li id="Lfrench">Fran&ccedil;ais</li>
-                                <li id="Langlais">Anglais</li>
-                                <li id="Lmalagasy">Malagasy</li>
+                            <div class="list" style="display: flex; flex-direction: row;">
+                                <select name="" id="langulist" style="font-size: 16px; text-decoration: none; background-color:transparent; border: none; font-family: 'Times New Roman';appearance: none; margin-left: 1rem;">
+                                    <option value="">Français &DoubleRightArrow;</option>
+                                    <option value="">Anglais &DoubleRightArrow;</option>
+                                    <option value="">Allemand &DoubleRightArrow;</option>
+                                    <option value="">Espagnol &DoubleRightArrow;</option>
+                                    <option value="">Portugais &DoubleRightArrow;</option>
+                                    <option value="">Malagasy &DoubleRightArrow;</option>
+                                    <option value="">Chinois &DoubleRightArrow;</option>
+                                    <option value="">Bresil &DoubleRightArrow;</option>
+                                </select>
+                                <li id="Lfrench" style="list-style: none;">Fran&ccedil;ais</li>
+                            </div>
+                            <div class="list" style="display: flex; flex-direction: row;">
+                                <select name="" id="" style="font-size: 16px; background-color:transparent; border: none; list-style: square; font-family: 'Times New Roman'; appearance: none; margin-left: 1rem;">
+                                    <option value="">Français &DoubleRightArrow;</option>
+                                    <option value="">Anglais &DoubleRightArrow;</option>
+                                    <option value="">Allemand &DoubleRightArrow;</option>
+                                    <option value="">Espagnol &DoubleRightArrow;</option>
+                                    <option value="">Portugais &DoubleRightArrow;</option>
+                                    <option value="">Malagasy &DoubleRightArrow;</option>
+                                    <option value="">Chinois &DoubleRightArrow;</option>
+                                    <option value="">Bresil &DoubleRightArrow;</option>
+                                </select>
+                                <li id="Langlais" style="list-style: none;">Anglais</li>
+                            </div>
+                            <div class="list" style="display: flex; flex-direction: row;">
+                                <select name="" id="" style="font-size: 16px; background-color:transparent; border: none; list-style: square; font-family: 'Times New Roman'; appearance: none; margin-left: 1rem;">
+                                    <option value="">Français &DoubleRightArrow;</option>
+                                    <option value="">Anglais &DoubleRightArrow;</option>
+                                    <option value="">Allemand &DoubleRightArrow;</option>
+                                    <option value="">Espagnol &DoubleRightArrow;</option>
+                                    <option value="">Portugais &DoubleRightArrow;</option>
+                                    <option value="">Malagasy &DoubleRightArrow;</option>
+                                    <option value="">Chinois &DoubleRightArrow;</option>
+                                    <option value="">Bresil &DoubleRightArrow;</option>
+                                </select>
+                                <li id="Lmalagasy" style="list-style: none;">Malagasy</li>
+                            </div>
                         </div>
 
                     </section>
@@ -106,15 +170,21 @@
 
                         <div id="Experience">
                             <h4>Experiences</h4>
+                                <span class="datyAsa1">Date | </span><span class="Entreprise1">Entreprise</span> 
                                 <li id="exp1">Post que vous avez gérés</li>
+                                <span class="datyAsa2">Date | </span><span class="Entreprise2">Entreprise</span> 
                                 <li id="exp2">Post que vous avez gérés</li>
+                                <span class="datyAsa3">Date | </span><span class="Entreprise3">Entreprise</span> 
                                 <li id="exp3">Post que vous avez gérés</li>
                         </div>
 
                         <div>
                             <h4>Formation</h4>
+                                <span class="datyBoss1">Date | </span><span class="Ecol1">Ecole</span>
                                 <li id="T5">Votre &eacute;tude</li>
+                                <span class="datyBoss2">Date | </span><span class="Ecol2">Ecole</span>
                                 <li id="3e">Votre &eacute;tude</li>
+                                <span class="datyBoss3">Date | </span><span class="Ecol3">Ecole</span>
                                 <li id="Tle">Votre &eacute;tude</li>
                         </div>
                         
@@ -163,6 +233,7 @@
                     <button type="button" id="toprint">Print</button>
                     <button type="button" id="toexport">Export</button>
                     <button type="button" id="clearInput">Clear</button>
+                    <button type="button" id="ObjAuto">Auto Obj</button>
                 </div>
             </section>
         </main>
